@@ -3,3 +3,4 @@ codexion
 obj/
 *.o
 tests/
+test_codexion.sh
